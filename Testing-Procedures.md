@@ -1,0 +1,1 @@
+lt -s voiceminder -p 5000
